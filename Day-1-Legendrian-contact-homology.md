@@ -2,12 +2,12 @@ General background on Legendrian submanifolds, holomorphic curves, Chekanov–El
 
 References:
 
-* * Etnyre, Legendrian and transversal knots
+* Etnyre, Legendrian and transversal knots
 
-* * Chekanov, Differential algebra of Legendrian links
+* Chekanov, Differential algebra of Legendrian links
 
 * * Ng, Computable Legendrian invariants
 
-*Ekholm, Etnyre, and Sullivan, Legendrian contact homology in P x R
+* Ekholm, Etnyre, and Sullivan, Legendrian contact homology in P x R
 
-*Ekholm, Morse flow trees and Legendrian contact homology in 1-jet spaces
+* Ekholm, Morse flow trees and Legendrian contact homology in 1-jet spaces
