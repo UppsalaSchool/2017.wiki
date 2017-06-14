@@ -9,4 +9,13 @@ References:
 * Ng, Framed knot contact homology
 * Ng, Combinatorial knot contact homology and transverse knots
 
+Speakers:
+Caitlin Leverson (LT), 
+Bahar Acu, 
+Orsola Capovilla-Searle, 
+Antoine Fermé, 
+Melissa Zhang.
+
 > (Melissa:) I'm happy to talk about any of these, but I'm particularly interested in the "Filtrations on the knot contact homology of transverse knots" paper. Do you all have preferences too?
+
+> (Antoine:) My preference would go to geometrical exposition i.e. conormal construction, etc.
