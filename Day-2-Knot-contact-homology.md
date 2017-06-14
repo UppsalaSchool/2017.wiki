@@ -18,4 +18,4 @@ Melissa Zhang.
 
 > (Melissa:) I'm happy to talk about any of these, but I'm particularly interested in the "Filtrations on the knot contact homology of transverse knots" paper. Do you all have preferences too?
 
-> (Antoine:) My preference would go to geometrical exposition i.e. conormal construction, etc.
+> (Antoine:) My preference would go to geometrical exposition i.e. conormal construction, interpreting gradient flow trees for the conormal torus - basically Ekholm and Etnyre's paper.
