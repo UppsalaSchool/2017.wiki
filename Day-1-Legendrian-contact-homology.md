@@ -7,12 +7,12 @@ Schedule:
 9:30-10:30 Marco Golla
 "Legendrian knots in dimension three"
 
-10:30:11:00 Coffee break
+10:30-11:00 Coffee break
 
 11:00-12:00 Daniel Alvarez-Gavela
 "Geometric definition of the Chekanov-Eliashberg DGA"
 
-12:00:2:00 Lunch time
+12:00-2:00 Lunch time
 
 2:00-3:00 Come Dattin
 "Linearization and bilinearization of the Chekanov-Eliashberg DGA"
