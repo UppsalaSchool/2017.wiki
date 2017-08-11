@@ -2,17 +2,27 @@ Cotangent bundles and the conormal construction, combinatorial and geometric for
 
 Schedule:
 
-9:00-9:50 A topological introduction to knot contact homology - Orsola Capovilla-Searle  
-9:50-10:00 Break  
-10:00-10:50 Invariants of knots, embeddings and immersions via contact geometry - Antoine Fermé  
-10:50-11:30 Coffee break  
-11:30-12:20 Knot contact homology - Antoine Fermé  
-12:30-14:00 Lunch  
-14:00-14:40 Framed knot contact homology - Orsola Capovilla-Searle  
-14:40-14:50 Break  
-14:50-15:30 Filtrations on the knot contact homology of transverse knots - Melissa Zhang  
-15:30- 16:10 Coffee break  
-16:10-17:00 Combinatorial knot contact homology and transverse knots - Melissa Zhang
+9:30-10:00 A topological introduction to knot contact homology - Orsola Capovilla-Searle
+
+10:00-10:10 Break
+
+10:10-11:00 Invariants of knots, embeddings and immersions via contact geometry - Antoine Fermé
+
+11:00-11:40 Coffee break
+
+11:40-12:30 Knot contact homology - Antoine Fermé
+
+12:30-14:00 Lunch
+
+14:00-14:30 Framed knot contact homology - Orsola Capovilla-Searle
+
+14:30-14:40 Break
+
+14:40-15:20 Filtrations on the knot contact homology of transverse knots - Melissa Zhang
+
+15:20- 16:00 Coffee break
+
+16:00-16:30 Combinatorial knot contact homology and transverse knots - Melissa Zhang
 
 
 References:
@@ -48,13 +58,18 @@ I will cover the isomorphism with the cord algebra, briefly talk about how it de
 
 
 **Filtrations on the knot contact homology of transverse knots - Melissa Zhang**
-
-TBA
-
-
 **Combinatorial knot contact homology and transverse knots - Melissa Zhang**
 
-TBA
+In this pair of talks, we discuss Ekholm, Etnyre, Ng, and Sullivan's
+effective transverse invariant arising from a filtration on the knot
+contact differential graded algebra. In the first talk, we focus on the
+geometric construction. In short, the two coorientations of the standard
+contact structure on $\mathbb{R}^3$ give rise to two almost complex
+hypersurfaces whose intersections with the disks in the KCH DGA
+define the filtration. In the second talk, we describe how to compute the
+transverse invariant and illustrate this via a preliminary example. We'll
+also discuss some applications, recent work, and open questions surrounding
+the invariant.
 
 
 
