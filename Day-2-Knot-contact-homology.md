@@ -2,7 +2,7 @@ Cotangent bundles and the conormal construction, combinatorial and geometric for
 
 Schedule:
 
-9:30-10:00 A topological introduction to knot contact homology - Orsola Capovilla-Searle
+9:15-10:00 A topological introduction to knot contact homology - Orsola Capovilla-Searle
 
 10:00-10:10 Break
 
