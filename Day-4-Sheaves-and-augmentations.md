@@ -28,7 +28,7 @@ Abstracts:
 
 **Legendrian Knots and Constructible Sheaves - Dogancan Karabas**
 
-For a given Legendrian knot Λ in M = R^3 or S^1×R^2, by seeing it in the contact submanifold of downward covectors in T∞M we define the Lagrangian L as the union of the cone over Λ and the zero section.
+For a given Legendrian knot Λ in M = R^3 or S^1 × R^2, by seeing it in the contact submanifold of downward covectors in T∞M we define the Lagrangian L as the union of the cone over Λ and the zero section.
 
 For a commutative ring k, we associate a (dg triangulated) category to L whose objects are complexes of constructible sheaves of k-modules over M with singular support in L and whose cohomology is bounded. By the work of Guillermou-Kashiwara-Schapira, it turns out that this category is invariant (up to quasi-equivalence) under the Legendrian isotopies of Λ.
 
