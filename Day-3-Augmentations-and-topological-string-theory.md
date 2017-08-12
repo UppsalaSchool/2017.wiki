@@ -13,7 +13,7 @@ Schedule:
 
 11:40-12:40 Jian Qiu 
 
-12:00-2:00 Lunch
+12:40-2:00 Lunch
 
 2:00-3:00 Abigail Ward 
 
