@@ -21,7 +21,7 @@ Schedule:
 
 4:00-5:00 Maksim Maydanskiy 
 
-5:10-5:40 Discussion session
+5:10-5:40 Informal discussion session
 
 
 Abstracts: 
