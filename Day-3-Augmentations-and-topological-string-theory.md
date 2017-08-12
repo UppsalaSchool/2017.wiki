@@ -1,13 +1,33 @@
 Augmentation variety of a link, Chern–Simons theory, resolved conifold, fillings of the conormal Legendrian of a knot, Gromov–Witten potential.
 
 
-Talks:
+Schedule:
 
-1. Fillings of the conormal Legendrian of a knot, augmentation variety and (3 variable) augmentation polynomial of a link, examples of augmentation varieties, augmentation polynomial and A-polynomial: AENV, Video N, N2, N1 (section 5.3), E.
-2. Chern-Simons theory (including Wilson loops and colored HOMFLY polynomial), topological strings, Witten's relation between the two: E, AENV, M.
-3. Resolved conifold, Ooguri-Vafa large N duality (possibly with background on Gopakumar-Vafa), example of the unknot: DSV, OV, M.
-4. Generalized SYZ mirror symmetry and Q-deformed A-polynomial (and the equation p = \partial W_K / \partial x on p. 17 of E): AV, AENV (section 2.4), E.
-5. Non-exact augmentation and its Gromov-Witten potential, relation between augmentation variety and Q-deformed A-polynomial (and again the equation p = \partial W_K / \partial x on p. 29 of E), the case of links: AENV, E (section 5), Video E.
+7:00-9:00 Breakfast
+
+9:00-10:00 Honghao Gao "Augmentation varieties and polynomials"
+
+10:10-11:10 Thomas Kragh 
+
+11:10-11:40 Coffee break
+
+11:40-12:40 Jian Qiu 
+
+12:00-2:00 Lunch
+
+2:00-3:00 Abigail Ward 
+
+3:00-4:00 Coffee break
+
+4:00-5:00 Maksim Maydanskiy 
+
+5:10-5:40 Discussion session
+
+
+Abstracts: 
+* Jian Qiu "Augmentation varieties and polynomials"
+
+Augmentations arise from a differential graded algebra associated to the conormal bundle of a knot (or a link). The augmentation variety and the augmentation polynomial characterize some properties of the space of augmentations. I will introduce these concepts, and explain their connections to other knot invariants such as the A-polynomial.
 
 
 References:
@@ -23,3 +43,13 @@ References:
 * AV: Aganagic, Vafa, Large N Duality, Mirror Symmetry, and a Q-deformed A-polynomial for Knots
 * Video A: https://www.youtube.com/watch?v=eEZQyu5PfN4
 * DSV: Diaconescu, Shende, Vafa, Large N duality, lagrangian cycles, and algebraic knots
+
+
+Tentative plan for talks:
+
+1. Fillings of the conormal Legendrian of a knot, augmentation variety and (3 variable) augmentation polynomial of a link, examples of augmentation varieties, augmentation polynomial and A-polynomial: AENV, Video N, N2, N1 (section 5.3), E.
+2. Chern-Simons theory (including Wilson loops and colored HOMFLY polynomial), topological strings, Witten's relation between the two: E, AENV, M.
+3. Resolved conifold, Ooguri-Vafa large N duality (possibly with background on Gopakumar-Vafa), example of the unknot: DSV, OV, M.
+4. Generalized SYZ mirror symmetry and Q-deformed A-polynomial (and the equation p = \partial W_K / \partial x on p. 17 of E): AV, AENV (section 2.4), E.
+5. Non-exact augmentation and its Gromov-Witten potential, relation between augmentation variety and Q-deformed A-polynomial (and again the equation p = \partial W_K / \partial x on p. 29 of E), the case of links: AENV, E (section 5), Video E.
+
