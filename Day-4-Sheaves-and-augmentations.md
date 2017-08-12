@@ -28,4 +28,11 @@ Abstracts:
 
 **Legendrian Knots and Constructible Sheaves - Dogancan Karabas**
 
-For a given Legendrian knotΛinM=R3orS1×R2, by seeing it in the contact submanifold of downwardcovectors inT∞Mwe define the LagrangianLas the union of the cone overΛand the zero section.For a commutative ringk, we associate a (dg triangulated) category toLwhose objects are complexes ofconstructible sheaves ofk-modules overMwith singular support inLand whose cohomology is bounded.By the work of Guillermou-Kashiwara-Schapira, it turns out that this category is invariant (up to quasi-equivalence) under the Legendrian isotopies ofΛ.I will talk about the basic definitions to understand this category, its Fukaya-theoretical (by the work ofNadler-Zaslow) and combinatorical interpretations, and the invariance of this category.Reference:Shende, Treumann, Zaslow - Legendrian Knots and Constructible Sheaves
+For a given Legendrian knot Λ in M = R^3 or S^1×R^2, by seeing it in the contact submanifold of downward covectors in T∞M we define the Lagrangian L as the union of the cone over Λ and the zero section.
+
+For a commutative ring k, we associate a (dg triangulated) category to L whose objects are complexes of constructible sheaves of k-modules over M with singular support in L and whose cohomology is bounded. By the work of Guillermou-Kashiwara-Schapira, it turns out that this category is invariant (up to quasi-equivalence) under the Legendrian isotopies of Λ.
+
+I will talk about the basic definitions to understand this category, its Fukaya-theoretical (by the work of Nadler-Zaslow) and combinatorical interpretations, and the invariance of this category.
+
+Reference: Shende, Treumann, Zaslow - Legendrian Knots and Constructible Sheaves
+
