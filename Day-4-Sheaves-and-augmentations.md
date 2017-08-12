@@ -12,8 +12,8 @@ Schedule:
 12:15:2:00      Lunch time      
 2:00-3:15       Noemie     
                 "Bilinearised Legendrian contact homology and the augmentation category"   
-3:15-4:00       Coffee break      
-4:00-5:15       Yin     
+3:15-3:45       Coffee break      
+3:45-5:00       Yin     
                 "Augmentations are sheaves"   
 
 References:
