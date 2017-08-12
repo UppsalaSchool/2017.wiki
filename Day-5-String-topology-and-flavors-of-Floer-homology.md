@@ -6,6 +6,35 @@ References:
 * Cieliebak, Ekholm, Latschev, and Ng, Knot contact homology, string topology, and the cord algebra
 * Ekholm, Ng, and Shende, A complete knot invariant from contact homology
 * Ekholm and Lekili, Duality between Lagrangian and Legendrian invariants
+
+Schedule:
+
+**9:30-10:20** Sebastian Pöder
+
+* _Intro: Symplectic homology and the wrapped Fukaya category_
+
+**10:20-11:00** Coffee break (fika)
+
+**11:00-11:50** Amiel Peiffer-Smadja
+
+* _The BEE surgery formula_
+ 
+**12:00-13:30** Lunch
+
+**13:30-14:20** Emilia Lundberg 
+
+* _Flavors of string homology_
+
+**14:40-15:30** Kevin Sackel 
+
+* _(Enhanced) knot contact homology detects smooth knot type_
+
+**15:30-16:10** Coffee break (fika)
+
+**16:10-17:00** Roger Casals 
+
+* _Legendrian dga and dualities_
+
 ---
 In this group:
 * Laura Starkston (LT) 
