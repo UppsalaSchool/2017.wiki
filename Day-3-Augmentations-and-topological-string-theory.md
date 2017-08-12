@@ -25,7 +25,7 @@ Schedule:
 
 
 Abstracts: 
-* Jian Qiu "Augmentation varieties and polynomials"
+* Honghao Gao "Augmentation varieties and polynomials"
 
 Augmentations arise from a differential graded algebra associated to the conormal bundle of a knot (or a link). The augmentation variety and the augmentation polynomial characterize some properties of the space of augmentations. I will introduce these concepts, and explain their connections to other knot invariants such as the A-polynomial.
 
