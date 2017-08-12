@@ -23,3 +23,6 @@ References:
 * [BC] Bourgeois and Chantraine, Bilinearised Legendrian contact homology and the augmentation category
 * [NRSSZ] Ng, Rutherford, Shende, Sivek, and Zaslow, Augmentations are sheaves
 * [C] Cornwell, KCH representations, augmentations, and A-polynomials
+
+Abstracts:
+
