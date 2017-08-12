@@ -13,11 +13,11 @@ Schedule:
 
 11:40-12:40 Jian Qiu 
 
-12:40-2:00 Lunch
+12:40-2:15 Lunch
 
-2:00-3:00 Abigail Ward 
+2:15-3:15 Abigail Ward 
 
-3:00-4:00 Coffee break
+3:15-4:00 Coffee break
 
 4:00-5:00 Maksim Maydanskiy 
 
