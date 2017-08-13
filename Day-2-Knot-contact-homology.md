@@ -49,7 +49,7 @@ Billions of years ago, Arnold conceived the idea of studying a smooth manifold M
 
 **Knot contact homology - Antoine Fermé**
 
-TBA
+Following the preceding talk, I will explain the application of LCH to conormal tori in the simplest case (ie with mod 2 coefficients). I will first discuss the case of unknot, then the case of braids in the 1-jet space of the torus, and finally the globalization. I will maybe allude to the cord algebra.
 
 
 **Framed knot contact homology - Orsola Capovilla-Searle**
