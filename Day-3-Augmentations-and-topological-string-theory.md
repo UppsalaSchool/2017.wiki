@@ -5,9 +5,9 @@ Schedule:
 
 7:00-9:00 Breakfast
 
-9:00-10:00 Honghao Gao "Augmentation varieties and polynomials"
+9:00-10:00 Honghao Gao: "Augmentation varieties and polynomials"
 
-10:10-11:10 Thomas Kragh 
+10:10-11:10 Thomas Kragh: "Chern-Simons theory and relations to the colored HOMFLY-PT polynomial"
 
 11:10-11:40 Coffee break
 
@@ -19,19 +19,23 @@ Schedule:
 
 3:15-4:00 Coffee break
 
-4:00-5:00 Maksim Maydanskiy, "Augmentations for knot DGA from exact and non-exact fillings, Gromov-Witten potential and the augmentation variety" 
+4:00-5:00 Maksim Maydanskiy: "Augmentations for knot DGA from exact and non-exact fillings, Gromov-Witten potential and the augmentation variety" 
 
 5:10-5:40 Informal discussion session
 
 
 Abstracts: 
-* Honghao Gao "Augmentation varieties and polynomials"
+* Honghao Gao: "Augmentation varieties and polynomials"
 
 Augmentations arise from a differential graded algebra associated to the conormal bundle of a knot (or a link). The augmentation variety and the augmentation polynomial characterize some properties of the space of augmentations. I will introduce these concepts, and explain their connections to other knot invariants such as the A-polynomial.
 
-* Maksim Maydanskiy, "Augmentations for knot DGA from exact and non-exact fillings, Gromov-Witten potential and the augmentation variety". 
+* Thomas Kragh: "Chern-Simons theory and relations to the colored HOMFLY-PT polynomial"
 
-As explained in Roman's talk, exact Lagrangian fillings give augmentations for Legendrian DGA.  For knot unit conormal the obvious filling is by conormal Lagrangian, and a slightly less obvious one glues the knot complement to it. The augmentations these give send the t variable in  relative H_1 representing the unit fiber 2-sphere to zero (i.e. Q=e^t to 1).  To find Q, we pass to the conifold Y and try to push the fillings there, by making them non-exact; then we define augmentations coming from these non-exact fillings in Y. These augmentations parameterize branches of the augmentation variety when Q is not 1 -- in fact for the two fillings above the branch is conjecturally the same, just viewed in Legendre dual way. I'll say some words about all of that; the subject is deep but the talk will be fairly superficial.
+I will review the mathematical definition of TQFTs and explain how Chern-Simons theory defines such a theory. Then I will describe using Wilson loops how it relates to colored HOMFLY-PT polynomials. 
+
+* Maksim Maydanskiy: "Augmentations for knot DGA from exact and non-exact fillings, Gromov-Witten potential and the augmentation variety"
+
+As explained in Roman's talk, exact Lagrangian fillings give augmentations for Legendrian DGA.  For knot unit conormal the obvious filling is by conormal Lagrangian, and a slightly less obvious one glues the knot complement to it. The augmentations these give send the t variable in relative H_1 representing the unit fiber 2-sphere to zero (i.e. Q=e^t to 1). To find Q, we pass to the conifold Y and try to push the fillings there, by making them non-exact; then we define augmentations coming from these non-exact fillings in Y. These augmentations parametrize branches of the augmentation variety when Q is not 1 -- in fact for the two fillings above the branch is conjecturally the same, just viewed in Legendre dual way. I'll say some words about all of that; the subject is deep but the talk will be fairly superficial.
 
 References:
 
