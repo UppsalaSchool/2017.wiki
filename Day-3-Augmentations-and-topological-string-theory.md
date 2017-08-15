@@ -15,7 +15,7 @@ Schedule:
 
 12:40-2:15 Lunch
 
-2:15-3:15 Abigail Ward 
+2:15-3:15 Abigail Ward: "Generalized SYZ mirror symmetry for the resolved conifold"​ 
 
 3:15-4:00 Coffee break
 
