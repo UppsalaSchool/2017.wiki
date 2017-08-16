@@ -18,6 +18,8 @@ Schedule:
 **11:00-11:50** Amiel Peiffer-Smadja
 
 * _The BEE surgery formula_
+
+I will explain how different symplectic and contact invariants change after a handle attachment on a legendrian sphere Λ. Then I will sketch some part of the proof of the main isomorphism between the wrapped floer homology of the cocore disk and the Chekanov DGA of Λ.
  
 **12:00-13:30** Lunch
 
