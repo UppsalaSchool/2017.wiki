@@ -11,7 +11,7 @@ Schedule:
 
 11:10-11:40 Coffee break
 
-11:40-12:40 Jian Qiu 
+11:40-12:40 Jian Qiu: "Closed string interpretation of Chern-Simons theory"
 
 12:40-2:15 Lunch
 
